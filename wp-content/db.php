@@ -1,0 +1,1 @@
+/srv/wp.t/wp-content/plugins/query-monitor/wp-content/db.php
